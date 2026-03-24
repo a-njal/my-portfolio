@@ -406,6 +406,37 @@ footer p { font-family:var(--font-mono); font-size:.75rem; color:var(--muted); }
 .hero-hologram {
   margin-top: 20px;
 }
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  background: rgba(0,0,0,0.6);
+  border: 1px solid rgba(0,245,255,0.2);
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #00f5ff;
+  box-shadow: 0 0 10px rgba(0,245,255,0.3);
+}
+.contact-form button {
+  width: 100%;
+}
 </style>
 </head>
 <body>
@@ -710,7 +741,7 @@ Developed a deep learning model using CNN to classify MRI brain scans and detect
       </div>
     </div>
     <div class="reveal">
-      <form action="https://formspree.io/f/xreynjgz" method="POST">
+      <form action="https://formspree.io/f/xreynjgz" method="POST" class="contact-form">
 
   <input type="text" name="name" placeholder="Your Name" required>
 
@@ -722,8 +753,7 @@ Developed a deep learning model using CNN to classify MRI brain scans and detect
     TRANSMIT MESSAGE →
   </button>
 
-
-      </form>
+</form>
     </div>
   </div>
 </section>
