@@ -710,12 +710,19 @@ Developed a deep learning model using CNN to classify MRI brain scans and detect
       </div>
     </div>
     <div class="reveal">
-      <form class="contact-form" id="contactForm">
-        <div class="form-group"><label for="name">Name</label><input type="text" id="name" placeholder="Jane Smith" required/></div>
-        <div class="form-group"><label for="email">Email</label><input type="email" id="email" placeholder="jane@company.com" required/></div>
-        <div class="form-group"><label for="message">Message</label><textarea id="message" rows="5" placeholder="Hi! I'd like to discuss an opportunity..." required></textarea></div>
-        <div class="form-status" id="formStatus"></div>
-        <button type="submit" class="btn btn-cyan" style="align-self:flex-start">Transmit Message →</button>
+      <form action="https://formspree.io/f/xreynjgz" method="POST">
+
+  <input type="text" name="name" placeholder="Your Name" required>
+
+  <input type="email" name="email" placeholder="Your Email" required>
+
+  <textarea name="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit" class="btn btn-cyan">
+    TRANSMIT MESSAGE →
+  </button>
+
+
       </form>
     </div>
   </div>
@@ -867,15 +874,7 @@ window.addEventListener('scroll',()=>{
   nLinks.forEach(a=>{ const on=a.getAttribute('href')===`#${cur}`; a.style.color=on?'var(--cyan)':''; a.style.textShadow=on?'var(--glow-cyan)':''; });
 });
 
-/* ═══ 9. CONTACT FORM ═══ */
-document.getElementById('contactForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  const st=document.getElementById('formStatus');
-  st.textContent="✓ Transmission received. I'll respond soon!";
-  this.reset();
-  setTimeout(()=>st.textContent='',5000);
-  // ✏️ TO ACTUALLY SEND EMAIL: use formspree.io
-});
+
 </script>
 </body>
 </html>
